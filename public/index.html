@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sinfxona paneli</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <div class="board">
+      <h1>Sinfxona paneli</h1>
+      <p id="stats"></p>
+    </div>
+
+    <form id="settings" class="card" novalidate>
+      <h2>Sozlamalar</h2>
+      <label for="count">Joylar soni</label>
+      <input id="count" type="number" min="1" max="60">
+      <button>Saqlash</button>
+    </form>
+
+    <p id="message" role="status"></p>
+    <ul id="seats"></ul>
+    <p class="hint">Bo'sh joyni bosing — o'quvchi yoziladi. Band joyni bosing — bo'shaydi. × — joyni olib tashlaydi.</p>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
